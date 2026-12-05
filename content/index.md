@@ -16,7 +16,7 @@
 
 ---
 
-### Inspiration  Guides and Resources
+### Week 3/4 :Inspiration  Guides and Resources
 
 - Featured Nugget: [[nug-xe-dinsta-ph-261123]] Awkwardness and Honesty in Composition Part 2
 
