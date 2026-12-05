@@ -18,45 +18,49 @@
 
 ### Inspiration  Guides and Resources
 
-- Featured Nugget: [[nug-xe-dist-ap-261111]]
+- Featured Nugget: [[nug-xe-dinsta-ph-261123]] Awkwardness and Honesty in Composition Part 2
 
-- Featured Article: [[is-jubl-pope-261118]]
+- Featured Article: 
 
-- Featured Art History Slide Shows: [[ws-xc-wk1-grd-261121]]
+- Featured Art History Slide Shows: [[ws-xc-wk3-grd-261121]]
 
 - Student Board : [[ws-xc0001-subs-261126]]
 
 - Sam's Board: [[ws-xc-0001-spw-261126]]
 
-- Student Spotlight: [[sw-judbla-001-261119]]
+- Student Spotlight: [[sw-uk-261111 (11)]]
 
-- Art History Spotlight:  [[h-landscape-gallace]] 
+- Art History Spotlight: [[h-morandi-1960]]
 
 ---
 
 ### **Pre-Workshop Prompt** :  [[nug-xc-ws-gr-261119]]
 
 > Student submissions: 
-- [ ] Kat
-- [x] Sunny 
+- [x] Kat
+- [ ] Sunny 
 - [ ] Jenny 
 - [x] Judith 
 
 Summary of student submissions: [[ws-xc0001-gr-rs-prmpt1-2611]]
 
 ---
+[[ ws-xc-0001-week1-2-arch-261202 | Week 1/2 Archive]]
 
-### **Week 1** [[ws-xc-wk1--strybrd-261121]]
 
-**In Class Paintings Received**
+### **Week 3** 
+
+Week 3 [[ws-xc-wk--strybrd-261121]]
+
+
+**Out of Class Paintings Received**
 - [ ] Kat
-- [x] Sunny 
+- [ ] Sunny 
 - [ ] Jenny 
-- [x] Judith 
+- [ ] Judith 
 
-** Sam sent email xchanges Thursday  261124** He is running late this week. Next week I will try to have it to you by Wednesday! 
-
-- [x] Sam
+Sam paintings and emails.
+- [ ] Sam
 
 **Email xchange completed:**
 - [ ] Kat
@@ -64,10 +68,6 @@ Summary of student submissions: [[ws-xc0001-gr-rs-prmpt1-2611]]
 - [ ] Jenny 
 - [ ] Judith 
 
----
 
-Week 2
-Week 3
 Week 4
 Week 5
-Week 6

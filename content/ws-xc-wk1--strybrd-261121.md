@@ -29,7 +29,7 @@
 		Sam's Demonstration Project : [[ws-xc-0001-spw-261126]]
 
 1. **Possible Pick and choose**  from current month exchange **monthlies.**
-		[[pub-nug-moc-261111]]
+	
 
 
 
