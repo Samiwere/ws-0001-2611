@@ -11,8 +11,8 @@ tags:
   - Cezanne
 ---
 
-[[ocean paintings]]
-[[se-mar-mey-reply-10-29-26]]
+%%[[ocean paintings]]%%
+%%[[se-mar-mey-reply-10-29-26]]%%
 
 ![](assets/cb8240c07b8823fe32e7ed8295abce6b.webp)
 

@@ -20,7 +20,7 @@
 
 - Featured Nugget: [[nug-xe-dinsta-ph-261123]] Awkwardness and Honesty in Composition Part 2
 
-- Featured Article: 
+- Featured Article: TBD 
 
 - Featured Art History Slide Shows: [[ws-xc-wk3-grd-261121]]
 
@@ -48,9 +48,9 @@ Summary of student submissions: [[ws-xc0001-gr-rs-prmpt1-2611]]
 [[ ws-xc-0001-week1-2-arch-261202 | Week 1/2 Archive]]
 
 
-### **Week 3** 
+### **Week 3/4** 
 
-Week 3 [[ws-xc-wk--strybrd-261121]]
+Week 3 In Class Guide [[ws-xc-wk3-strybrd-261205]]
 
 
 **Out of Class Paintings Received**
