@@ -30,8 +30,9 @@
 
 - Student Spotlight: [[sw-uk-261111 (11)]]
 
-- Art History Spotlight: [[h-morandi-1960]]
+- Art History Spotlight: [[h-morandi-1960]] and  [[h-runquist.md]]
 
+- Art Gallery Spotlight: https://www.dowlingwalsh.com
 ---
 
 ### **Pre-Workshop Prompt** :  [[nug-xc-ws-gr-261119]]
@@ -54,10 +55,10 @@ Week 3 In Class Guide [[ws-xc-wk3-strybrd-261205]]
 
 
 **Out of Class Paintings Received**
-- [ ] Kat
+- [x] Kat
 - [ ] Sunny 
 - [ ] Jenny 
-- [ ] Judith 
+- [x] Judith 
 
 Sam paintings and emails.
 - [ ] Sam
@@ -71,3 +72,5 @@ Sam paintings and emails.
 
 Week 4
 Week 5
+
+

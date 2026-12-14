@@ -23,7 +23,14 @@ Goals :
 	1. Copy the Teotihuacan Painting Reproduction. 
 
 		**Demonstration**
-		Sam's Demonstration Project : [[Not Here Yet]]
+		Sam's Demonstration Project :See image below
+
+
+
+| | |
+| --- | --- |
+| ![](assets/75d98c8b54024af2c93db43b25277dad.jpg) | ![](assets/efcf460c58e29aa21f744fc6a0c2f788.jpg) |
+| ![](assets/ff31e0e9622471c77f718a9bc6877b31.jpg) | ![](assets/65823d0e5ec20c213dfbb25acca11fd0.jpg) |
 
 
 **Suggested out of class work:**
