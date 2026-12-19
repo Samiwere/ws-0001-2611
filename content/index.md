@@ -22,7 +22,9 @@
 
 - Featured Article: TBD 
 
-- Featured Art History Slide Shows: [[ws-xc-wk3-grd-261121]]
+- Featured Art History Slide Shows: 
+- [[ws-xc-wk3-grd-261121]]
+- [[ws-xc0001-wk4-figslides-preview]]
 
 - Student Board : [[ws-xc0001-subs-261126]]
 
